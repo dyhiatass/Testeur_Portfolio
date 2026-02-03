@@ -20,14 +20,14 @@
   {
     "image":"https://res.cloudinary.com/dwt9fgeql/image/upload/v1738142211/ew85dlrvy4k4fhvbyy6d.jpg",
     "title": "Lola Parfums",
-    "text": "Développement complet d'un site vitrine et e-commerce, de la conception au déploiement. Mise en place du backend avec Symfony et MySQL, création des templates Twig et intégration des interactions dynamiques en JavaScript. Organisation de la logique métier et des fonctionnalités e-commerce.",
-    "link": "https://github.com/dyhiatass/lolaparfums.git"
+    "text": "Site e-commerce avec Symfony, JavaScript et MySQL. Création d'un dashboard de gestion des produits. Rédaction des features en BDD (Cucumber), cas de test et automatisation avec Selenium/Java. Déploiement sur VPS avec Docker.",
+    "link": "https://www.lolaparfums.fr/"
   },
   {
     "image":"https://res.cloudinary.com/dwt9fgeql/image/upload/v1737565150/ow2oihcqhoeyrqtkljky.png",
     "title": "Renova Architects",
-    "text": "Conception et développement d'un site vitrine moderne avec React et Node.js, de l'analyse des besoins à la mise en ligne. Intégration d'une plateforme interactive pour la gestion des devis, des projets et des contacts, avec une organisation logique des fonctionnalités et une gestion optimisée des données.",
-    "link": "https://frontend-react-asuf.onrender.com/"
+    "text": "Site vitrine développé avec React et Node.js pour un bureau d'architecture. Backend : API REST sécurisée (Node.js/TypeScript, MongoDB, JWT) et automatisation des mails (Nodemailer). Frontend : React + Redux pour la gestion des devis, formulaires et dashboard. Tests manuels et exploratoires. Déploiement en production avec Docker sur VPS (LWS).",
+    "link": "https://www.renovarchitects.fr/"
   },
   {
     "image":"https://res.cloudinary.com/dwt9fgeql/image/upload/v1737565014/qutvfnhy6dwxje7ots43.jpg",
